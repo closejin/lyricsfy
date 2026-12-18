@@ -3,7 +3,7 @@ import Foundation
 enum Config {
     /// Create an app at https://developer.spotify.com/dashboard, add the redirect URI below,
     /// and paste its Client ID here. (PKCE flow — no client secret needed.)
-    static let spotifyClientID = "PASTE_YOUR_SPOTIFY_CLIENT_ID"
+    static let spotifyClientID = "c4626d62c8eb48afbe2f3b0da104dabc"
     static let redirectURI = "lyricsfy://callback"
     static let callbackScheme = "lyricsfy"
     static let scopes = "user-read-currently-playing user-read-playback-state"
